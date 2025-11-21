@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+
+
+    <script>
+
+        function validarEdad(edad) {
+            if (edad < 12) {
+                alert("Eres un niñ@");
+            } else if (edad < 18) {
+                alert("Eres un adolescente");
+            } else if (edad < 60) {
+                alert("Eres un adulto");
+            }
+            else {
+                alert("Eres un adulto mayor");
+            }
+
+            alert("Programa terminado.");
+        }
+
+        let edad = prompt("Ingresa tu edad");
+
+        let edadNumero = Number(edad);
+
+        if (isNaN(edad)) {
+            alert(`El valor ingresado [${edad}] no es un número.`);
+        }else if(edad < 0 || edad > 150){
+            alert(`El valor ingresado [${edad}] está fuera de rango\nRango: [0-150].`);
+        }else{
+            validarEdad(edadNumero); 
+        }
+
+    </script>
+</body>
+
+</html>
